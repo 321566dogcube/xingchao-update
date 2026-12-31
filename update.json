@@ -1,0 +1,15 @@
+{
+  "platform": "android",
+  "version": "1.5.3",
+  "code": 11,
+  "minCode": 1,
+  "force": false,
+  "url": "https://aka.doubaocdn.com/s/2wphmF0zW7",
+  "size": 18360656,
+  "sha256": "9244328d9372d0829adac3e815771768c36d511c4f4d66ef90c8699e158c1cf1",
+  "notes": [
+    "新增 GitHub 备用更新通道：与官方服务器双源并发检测，任一可用即可发现新版本",
+    "弱网或官方服务器繁忙时更新检测更可靠，GitHub 源短超时自动降级，不影响正常使用"
+  ],
+  "publishedAt": "2026-12-31T14:46:00+08:00"
+}
